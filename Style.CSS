@@ -1,0 +1,41 @@
+nav ul li{
+float: left;
+}
+nav ul{
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow:hidden;
+}
+
+nav{
+    background-color: rgb(94, 63, 208);
+    margin: 0;
+    padding: 0;
+}
+nav ul li a{
+display:block;
+color: rgb(255, 255, 255);
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+nav ul li a:hover{
+    background-color: blue;
+}
+header h1{
+    background-color: darkslateblue;
+    color: whitesmoke;
+}
+footer{
+    background-color: rgb(170, 170, 170);
+}
+main{
+    background-color: whitesmoke;
+}
+body{
+    background-color: whitesmoke;
+    margin: auto;
+    width: 80%;
+}
